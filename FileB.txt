@@ -1,3 +1,2 @@
 This is file B for practice
 Learning Devops 
-this change is today 25th Mar
