@@ -3,3 +3,8 @@ Learning Devops
 This is third change
 ssssssssssssss
 last change 
+<<<<<<< HEAD
+=======
+do change is main 
+
+>>>>>>> 426e3e5 (new)
